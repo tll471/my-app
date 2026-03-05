@@ -1,0 +1,18 @@
+.Menu
+{
+    background-color: rgb(141, 154, 192);
+    width: 300px;
+    height: 68vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.Menu1
+{
+    font-size: 17px;
+}
+body.Dark .Menu
+{
+    background-color: #222;
+    color: white;
+}

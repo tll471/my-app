@@ -1,6 +1,11 @@
 .App {
   text-align: center;
 }
+.menu_text
+{
+  display: flex;
+  flex-direction: row;
+}
 
 .App-logo {
   height: 40vmin;
